@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_dark">#121418</color>
+    <color name="card_background">#1C1F26</color>
+    <color name="edit_text_border">#2C313C</color>
+    <color name="text_hint">#5C6370</color>
+    <color name="primary_blue">#4A69FF</color>
+    <color name="primary_cyan">#00D2FF</color>
+    <color name="logout_red">#FF4B4B</color>
+    <color name="attendance_cyan">#00D2FF</color>
+    <color name="card_dark">#1C1F26</color>
+    <color name="recent_activity_bg">#161920</color>
+</resources>
